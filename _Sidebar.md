@@ -1,1 +1,1 @@
-I'm making all of these because I want not I'm doing it as my job. Please be awere because i can do some bads in my work.
+I'm making all of these because I want no I'm not doing it as my job. Please be awere because i can do some bads in my work.
